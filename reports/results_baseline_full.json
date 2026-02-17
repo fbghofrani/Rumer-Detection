@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.8898318654923939,
+  "precision": 0.704773129051267,
+  "recall": 0.8647866955892987,
+  "f1": 0.7766233766233767,
+  "roc_auc": 0.9572907102255067,
+  "pr_auc_ap": 0.8791803495121466,
+  "confusion_matrix": [
+    [
+      4361,
+      501
+    ],
+    [
+      187,
+      1196
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n           0     0.9589    0.8970    0.9269      4862\n           1     0.7048    0.8648    0.7766      1383\n\n    accuracy                         0.8898      6245\n   macro avg     0.8318    0.8809    0.8518      6245\nweighted avg     0.9026    0.8898    0.8936      6245\n",
+  "n_test": 6245,
+  "ckpt_path": "outputs/run_gpt2_baseline/best_model.pt"
+}
